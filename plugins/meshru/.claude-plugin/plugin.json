@@ -1,0 +1,24 @@
+{
+  "name": "meshru",
+  "displayName": "meshru",
+  "version": "0.1.0",
+  "description": "meshru (meshru.com) verisiyle BIST ve ABD hisseleri ile fonların katılım finansı (faizsiz) uygunluğu, katılım endeksi listeleri ve KAP bildirimleri. Bilgi amaçlıdır; yatırım tavsiyesi ve fetva değildir.",
+  "author": {
+    "name": "meshru",
+    "url": "https://meshru.com"
+  },
+  "homepage": "https://meshru.com",
+  "keywords": [
+    "katılım",
+    "faizsiz",
+    "islamic finance",
+    "shariah",
+    "BIST",
+    "AAOIFI",
+    "KAP",
+    "TEFAS"
+  ],
+  "license": "LicenseRef-meshru",
+  "privacyPolicyUrl": "https://meshru.com/gizlilik-politikasi",
+  "icon": ".claude-plugin/icon.png"
+}

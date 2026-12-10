@@ -1,0 +1,13 @@
+{
+  "name": "meshru",
+  "owner": { "name": "meshru", "url": "https://meshru.com" },
+  "description": "meshru: BIST ve ABD hisseleri ile fonlar için katılım finansı (faizsiz) uygunluk taraması.",
+  "plugins": [
+    {
+      "name": "meshru",
+      "source": "./plugins/meshru",
+      "description": "meshru verisiyle hisse ve fon uygunluğu, katılım endeksi listeleri, KAP bildirimleri. Yatırım tavsiyesi ve fetva değildir.",
+      "category": "finance"
+    }
+  ]
+}
