@@ -1,7 +1,7 @@
 {
   "name": "meshru",
   "displayName": "meshru",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "meshru (meshru.com) verisiyle BIST ve ABD hisseleri ile fonların katılım finansı (faizsiz) uygunluğu, katılım endeksi listeleri ve KAP bildirimleri. Bilgi amaçlıdır; yatırım tavsiyesi ve fetva değildir.",
   "author": {
     "name": "meshru",
